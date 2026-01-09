@@ -1,0 +1,5 @@
+{
+  "name": "Covering Plant - Delivery Forecast",
+  "description": "A specialized tool for aggregating data from OU and ST Excel worksheets, providing delivery forecasts, multidimensional pivot matrices, and detailed summary analytics.",
+  "requestFramePermissions": []
+}
